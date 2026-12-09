@@ -1,0 +1,31 @@
+:root {
+  /* palette */
+  --charcoal: #141414;
+  --graphite: #1d1d1f;
+  --graphite-2: #2a2a2d;
+  --ivory: #f5f2ec;
+  --paper: #faf8f4;
+  --sand: #ece4d6;
+  --beige: #d9cbb3;
+  --gold: #b08d57;
+  --gold-2: #c9a46a;
+  --ink: #1a1a1a;
+  --muted: #6b665e;
+  --muted-dark: #a39e95;
+  --line: rgba(20, 20, 20, 0.12);
+  --line-dark: rgba(245, 242, 236, 0.14);
+
+  /* type */
+  --serif: 'Cormorant Garamond', 'Times New Roman', Georgia, serif;
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* layout */
+  --pad: clamp(20px, 5vw, 80px);
+  --max: 1320px;
+  --header-h: 76px;
+  --section-y: clamp(96px, 14vw, 180px);
+
+  /* motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
+}
