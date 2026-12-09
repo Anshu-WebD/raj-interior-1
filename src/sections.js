@@ -139,8 +139,9 @@ function initCounters() {
 function initChrome(lenis) {
   const header = document.querySelector('.header');
   ScrollTrigger.create({
-    trigger: '.film', start: 'bottom top+=80', end: 'max',
-    onToggle: (self) => header.classList.toggle('is-solid', self.isActive),
+    trigger: '.film', start: 'bottom top+=80',
+    onEnter: () => header.classList.add('is-solid'),
+    onLeaveBack: () => header.classList.remove('is-solid'),
   });
   ScrollTrigger.create({
     start: 40, end: 'max',
